@@ -9,23 +9,27 @@
 </head>
 <body>
     <header>
-        <img src="img/logo.svg" alt="Tom's Jazz School">
-        <nav>
-            <a href="#home">Inicio</a>
-            <a href="#cursos">Cursos</a>
-            <a href="#eventos">Eventos</a>
-            <a href="#contato">Contato</a>
-        </nav>
-        <a href="#inscricao" class="button mt-1 mb-1 max-auto">Inscreva-se</a>
+        <div class="container">
+            <img src="img/logo.svg" alt="Tom's Jazz School">
+            <nav>
+                <a href="#home">Inicio</a>
+                <a href="#cursos">Cursos</a>
+                <a href="#eventos">Eventos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <a href="#inscricao" class="button mt-1 mb-1 max-auto">Inscreva-se</a>
+        </div>
     </header>
     <main>
         <section class="hero-section">
+            <div class="container row-reverse">
             <img src="img/hero-img.svg" alt="Banda de Jazz">
             <div>
                 <h1 class="mt-2">Crie algo <span class="text-primary decoration">impactante</span> com música</h1>
                 <p class="mt-2 mb-2">Descubra o poder da música jazz e transforme sua paixão em habilidades profissionais.</p>
 
-                 <a href="#" class="<!--button--> button mt-1 mb-1 max-auto">Comece Agora</a> 
+                 <a href="#" class="button">Comece Agora</a> 
+            </div>
             </div>
         </section>
         <section class="courses-section">
@@ -62,21 +66,23 @@
         </section>
     </main>
     <footer>
-        <div>
-            <img src="img/logo.svg" alt="Tom's Jazz School" class="mt-1 mb-1">
-            <p class="mb-2">Venha nos visitar e descubra o mundo do jazz!</p>
+        <div class="container">
+            <div class="about-column">
+                <img src="img/logo.svg" alt="Tom's Jazz School" class="mt-1 mb-1">
+                <p class="mb-2">Venha nos visitar e descubra o mundo do jazz!</p>
+            </div>
+            <nav class="mb-2">
+                <a href="#">Inicio</a>
+                <a href="#cursos">Cursos</a>
+                <a href="#eventos">Eventos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <form class="newsletter-form">
+                <label for="email" class="mb-1">Inscreva-se na nossa newsletter:</label>
+                <input type="email" id="email" class="mb-2" name="email" placeholder="Seu melhor email" required>
+                <button class="button mb-2" >Quero Receber</button>
+            </form>
         </div>
-        <nav class="mb-2">
-            <a href="#">Inicio</a>
-            <a href="#cursos">Cursos</a>
-            <a href="#eventos">Eventos</a>
-            <a href="#contato">Contato</a>
-        </nav>
-        <form class="newsletter-form">
-            <label for="email" class="mb-1">Inscreva-se na nossa newsletter:</label>
-            <input type="email" id="email" class="mb-2" name="email" placeholder="Seu melhor email" required>
-            <button class="button mb-2" >Quero Receber</button>
-        </form>
     </footer>
 </body>
 </html>
