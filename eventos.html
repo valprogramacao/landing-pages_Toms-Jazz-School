@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agenda de jam sessions, recitais e workshops da Tom's Jazz School.">
+    <link rel="stylesheet" href="style.css">
+    <title>Eventos | Tom's Jazz School</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo-link"><img src="img/logo.svg" alt="Tom's Jazz School"></a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="eventos.html" aria-current="page">Eventos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+            <a href="inscricao.html" class="button mt-1 mb-1 mx-auto">Inscreva-se</a>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container row-reverse">
+                <img src="img/photo-jazz.avif" alt="Banda se apresentando no palco" class="page-hero-img" loading="lazy">
+                <div>
+                    <p class="kicker">Agenda</p>
+                    <h1 class="mt-1">Jazz <span class="text-primary">ao vivo</span> o ano todo</h1>
+                    <p class="mt-2 mb-2">Jam sessions, recitais e workshops para alunos e para quem ama jazz. Venha assistir ou subir no palco!</p>
+                    <a href="#agenda" class="button">Ver agenda</a>
+                </div>
+            </div>
+        </section>
+        <section class="content-section" id="agenda">
+            <h2 class="text-center">Próximos <span class="text-primary">eventos</span></h2>
+            <div class="event-grid mt-2">
+                <article class="event-card">
+                    <img src="img/photo-jazz.avif" alt="Banda se apresentando no palco" class="event-img" loading="lazy">
+                    <div class="event-body">
+                        <p class="event-date">Toda sexta-feira &middot; 20h</p>
+                        <h3>Jam Session de Sexta</h3>
+                        <p>Traga seu instrumento e toque com alunos e professores. Aberto ao público.</p>
+                        <p class="event-place">Auditório da escola</p>
+                    </div>
+                </article>
+                <article class="event-card">
+                    <img src="img/recital-piano.avif" alt="Piano de cauda em um palco com luz suave" class="event-img" loading="lazy">
+                    <div class="event-body">
+                        <p class="event-date">Último sábado do mês &middot; 16h</p>
+                        <h3>Recital de Piano</h3>
+                        <p>Alunos do curso de Piano Popular apresentam standards e composições próprias.</p>
+                        <p class="event-place">Sala de concertos</p>
+                    </div>
+                </article>
+                <article class="event-card">
+                    <img src="img/photo-bateria.avif" alt="Baterista tocando em um show com luz azul" class="event-img" loading="lazy">
+                    <div class="event-body">
+                        <p class="event-date">Mensal &middot; 14h</p>
+                        <h3>Workshop de Bateria Jazz</h3>
+                        <p>Vassourinhas, condução no prato e dinâmica com nossos professores convidados.</p>
+                        <p class="event-place">Estúdio 2</p>
+                    </div>
+                </article>
+                <article class="event-card">
+                    <img src="img/notie-sax.avif" alt="Músico tocando saxofone" class="event-img" loading="lazy">
+                    <div class="event-body">
+                        <p class="event-date">Bimestral &middot; 19h30</p>
+                        <h3>Noite do Sax</h3>
+                        <p>Uma noite dedicada ao saxofone, do bebop ao jazz contemporâneo.</p>
+                        <p class="event-place">Auditório da escola</p>
+                    </div>
+                </article>
+            </div>
+            <div class="cta-box mt-2 container-text">
+                <div>
+                    <strong>Quer tocar em um evento?</strong>
+                    <p>Alunos matriculados podem se apresentar nas jam sessions.</p>
+                </div>
+                <a href="inscricao.html" class="button">Inscreva-se</a>
+            </div>
+            <p class="photo-credit">Fotos: <a href="https://unsplash.com/photos/eJfOES1fOn4" target="_blank" rel="noopener">Josh Olalde</a>, <a href="https://unsplash.com/photos/pFA6E0RBZZE" target="_blank" rel="noopener">Dolo Iglesias</a>, <a href="https://unsplash.com/photos/AN1yEAntWxc" target="_blank" rel="noopener">Jeromey Balderrama</a> / Unsplash</p>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="about-column">
+                <img src="img/logo.svg" alt="Tom's Jazz School" class="mt-1 mb-1">
+                <p class="mb-2">Venha nos visitar e descubra o mundo do jazz!</p>
+            </div>
+            <nav class="mb-2">
+                <a href="index.html">Inicio</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+            <form class="newsletter-form" action="#" method="post">
+                <label for="email" class="mb-1">Inscreva-se na nossa newsletter:</label>
+                <input type="email" id="email" class="mb-2" name="email" placeholder="Seu melhor email" required>
+                <button type="submit" class="button mb-2">Quero Receber</button>
+            </form>
+        </div>
+    </footer>
+</body>
+</html>

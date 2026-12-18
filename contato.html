@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com a Tom's Jazz School.">
+    <link rel="stylesheet" href="style.css">
+    <title>Contato | Tom's Jazz School</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo-link"><img src="img/logo.svg" alt="Tom's Jazz School"></a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="contato.html" aria-current="page">Contato</a>
+            </nav>
+            <a href="inscricao.html" class="button mt-1 mb-1 mx-auto">Inscreva-se</a>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container row-reverse">
+                <img src="img/photo-piano.avif" alt="Teclado de piano branco" class="page-hero-img" loading="lazy">
+                <div>
+                    <p class="kicker">Fale conosco</p>
+                    <h1 class="mt-1">Vamos <span class="text-primary">conversar</span>?</h1>
+                    <p class="mt-2 mb-2">Tire suas dúvidas sobre cursos, horários e eventos. Respondemos em até 1 dia útil.</p>
+                </div>
+            </div>
+        </section>
+        <section class="content-section">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Onde <span class="text-primary">estamos</span></h2>
+                    <ul class="mt-2">
+                        <li><strong>Endereço:</strong> Rua do Jazz, 123 &ndash; Centro, São Paulo/SP</li>
+                        <li><strong>Telefone:</strong> <a href="tel:+5511900000000">(11) 90000-0000</a></li>
+                        <li><strong>E-mail:</strong> <a href="mailto:contato@tomsjazzschool.com.br">contato@tomsjazzschool.com.br</a></li>
+                        <li><strong>Horário:</strong> Segunda a sábado, das 9h às 21h</li>
+                    </ul>
+                </div>
+                <form class="form" action="#" method="post" data-success="Mensagem enviada! Em breve entraremos em contato.">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" required>
+                    <label for="contato-email">E-mail</label>
+                    <input type="email" id="contato-email" name="email" required>
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto">
+                        <option>Dúvidas sobre cursos</option>
+                        <option>Eventos</option>
+                        <option>Parcerias</option>
+                        <option>Outro</option>
+                    </select>
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    <button type="submit" class="button mt-1">Enviar mensagem</button>
+                    <p class="form-success" role="status" hidden></p>
+                </form>
+            </div>
+            <p class="photo-credit">Fotos: Unsplash</p>
+        </section>
+    <script src="script.js"></script>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="about-column">
+                <img src="img/logo.svg" alt="Tom's Jazz School" class="mt-1 mb-1">
+                <p class="mb-2">Venha nos visitar e descubra o mundo do jazz!</p>
+            </div>
+            <nav class="mb-2">
+                <a href="index.html">Inicio</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+            <form class="newsletter-form" action="#" method="post">
+                <label for="email" class="mb-1">Inscreva-se na nossa newsletter:</label>
+                <input type="email" id="email" class="mb-2" name="email" placeholder="Seu melhor email" required>
+                <button type="submit" class="button mb-2">Quero Receber</button>
+            </form>
+        </div>
+    </footer>
+</body>
+</html>

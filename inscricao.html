@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inscreva-se em um curso da Tom's Jazz School.">
+    <link rel="stylesheet" href="style.css">
+    <title>Inscrição | Tom's Jazz School</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo-link"><img src="img/logo.svg" alt="Tom's Jazz School"></a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+            <a href="inscricao.html" class="button mt-1 mb-1 mx-auto">Inscreva-se</a>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container row-reverse">
+                <img src="img/photo-bateria.avif" alt="Baterista tocando em um show com luz azul" class="page-hero-img" loading="lazy">
+                <div>
+                    <p class="kicker">Inscrição</p>
+                    <h1 class="mt-1">Comece sua <span class="text-primary">jornada</span> no jazz</h1>
+                    <p class="mt-2 mb-2">Preencha o formulário e agende uma aula experimental gratuita. Nossa equipe confirma o horário com você.</p>
+                </div>
+            </div>
+        </section>
+        <section class="content-section">
+            <div class="container-text">
+                <form class="form" action="#" method="post" data-success="Inscrição recebida! Vamos entrar em contato para confirmar sua aula experimental.">
+                    <label for="insc-nome">Nome completo</label>
+                    <input type="text" id="insc-nome" name="nome" required>
+                    <label for="insc-email">E-mail</label>
+                    <input type="email" id="insc-email" name="email" required>
+                    <label for="insc-tel">Telefone / WhatsApp</label>
+                    <input type="tel" id="insc-tel" name="telefone" placeholder="(11) 90000-0000">
+                    <label for="curso">Curso de interesse</label>
+                    <select id="curso" name="curso" required>
+                        <option value="piano">Piano Popular</option>
+                        <option value="teoria-musical">Teoria Musical</option>
+                        <option value="sax-alto">Sax Alto</option>
+                        <option value="bateria">Bateria</option>
+                    </select>
+                    <fieldset>
+                        <legend>Seu nível</legend>
+                        <label class="inline"><input type="radio" name="nivel" value="iniciante" checked> Iniciante</label>
+                        <label class="inline"><input type="radio" name="nivel" value="intermediario"> Intermediário</label>
+                        <label class="inline"><input type="radio" name="nivel" value="avancado"> Avançado</label>
+                    </fieldset>
+                    <label for="periodo">Melhor período</label>
+                    <select id="periodo" name="periodo">
+                        <option>Manhã</option>
+                        <option>Tarde</option>
+                        <option>Noite</option>
+                        <option>Sábado</option>
+                    </select>
+                    <button type="submit" class="button mt-1">Enviar inscrição</button>
+                    <p class="form-success" role="status" hidden></p>
+                </form>
+                <p class="photo-credit">Fotos: <a href="https://unsplash.com/photos/AN1yEAntWxc" target="_blank" rel="noopener">Jeromey Balderrama</a> / Unsplash</p>
+            </div>
+        </section>
+    <script src="script.js"></script>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="about-column">
+                <img src="img/logo.svg" alt="Tom's Jazz School" class="mt-1 mb-1">
+                <p class="mb-2">Venha nos visitar e descubra o mundo do jazz!</p>
+            </div>
+            <nav class="mb-2">
+                <a href="index.html">Inicio</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+            <form class="newsletter-form" action="#" method="post">
+                <label for="email" class="mb-1">Inscreva-se na nossa newsletter:</label>
+                <input type="email" id="email" class="mb-2" name="email" placeholder="Seu melhor email" required>
+                <button type="submit" class="button mb-2">Quero Receber</button>
+            </form>
+        </div>
+    </footer>
+</body>
+</html>
